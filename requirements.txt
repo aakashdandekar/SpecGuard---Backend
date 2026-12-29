@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+asyncpg
+redis
+google-genai
+sqlalchemy[asyncio]
+python-jose
+python-multipart
+pillow
+bcrypt
+requests
+beautifulsoup4
